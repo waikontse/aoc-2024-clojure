@@ -60,14 +60,21 @@
 (defn update-puzzles-with-distances [puzzle-inputs]
   (map #(update-puzzle-with-distances %) puzzle-inputs))
 
+(defn find-matching-from-to
+  "docstring"
+  [from to]
+  )
+
 (defn find-all-matching [] nil)
 
 (parse-input example)
 
 (defn solve-part-1 [input]
   (let [parsed-scanners (parse-input input)
+        updated-parsed-scanners (update-puzzles-with-distances parsed-scanners)
+
         ]
-    (update-puzzles-with-distances parsed-scanners))
+    )
   )
 
 
